@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2762238393110593" crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,7 +41,7 @@
       <img src="/logo-perfil.png?v=3" alt="Logo" class="w-8 h-8 rounded-lg object-contain">
       <span>Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span>
     </a>
-    <a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a>
+    <span class="flex gap-4"><a href="/guias.html" class="text-xs font-semibold text-slate-500 underline underline-offset-4">Guías</a><a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a></span>
   </div>
 </header>
 
@@ -62,7 +63,7 @@
         <p><strong>Denominación del sitio:</strong> CalculadoraRentabilidad.com</p>
         <p><strong>Titular del portal:</strong> Raúl Peche Robles</p>
         <p><strong>Actividad:</strong> Divulgación y desarrollo de software de cálculo y análisis financiero orientativo.</p>
-        <p><strong>Correo electrónico de contacto:</strong> <a href="mailto:raulpeche21@gmail.com" class="text-emerald-700 font-semibold hover:underline">raulpeche21@gmail.com</a></p>
+        <p><strong>Correo electrónico de contacto:</strong> <a href="mailto:calculadorarentabilidad@gmail.com" class="text-emerald-700 font-semibold hover:underline">calculadorarentabilidad@gmail.com</a></p>
         <p><strong>Ubicación y ámbito:</strong> Granada, Andalucía, España</p>
       </div>
     </section>
@@ -120,13 +121,18 @@
   <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-3 justify-between">
     <p>© CalculadoraRentabilidad.com — Aviso Legal y Condiciones de Uso.</p>
     <nav class="flex flex-wrap gap-4">
+      <a class="underline" href="/guias.html">Guías</a>
+      <a class="underline" href="/como-calculamos.html">Cómo calculamos</a>
+      <a class="underline" href="/sobre-nosotros.html">Sobre el proyecto</a>
+      <a class="underline" href="/contacto.html">Contacto</a>
+      <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
       <a class="underline" href="/privacidad.html">Privacidad</a>
       <a class="underline" href="/cookies.html">Cookies</a>
-      <a class="underline" href="/contacto.html">Contacto</a>
-      <a class="underline" href="/sobre-nosotros.html">Sobre Nosotros</a>
+      <button class="underline" onclick="resetCookies()">Configurar cookies</button>
     </nav>
   </div>
 </footer>
 
+<script src="/consent.js"></script>
 </body>
 </html>

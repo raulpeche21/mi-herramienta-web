@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2762238393110593" crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,7 +41,7 @@
       <img src="/logo-perfil.png?v=3" alt="Logo" class="w-8 h-8 rounded-lg object-contain">
       <span>Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span>
     </a>
-    <a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a>
+    <span class="flex gap-4"><a href="/guias.html" class="text-xs font-semibold text-slate-500 underline underline-offset-4">Guías</a><a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a></span>
   </div>
 </header>
 
@@ -61,7 +62,7 @@
       <div class="bg-slate-50 p-4 rounded-lg border text-sm space-y-1 text-slate-800">
         <p><strong>Titular del Sitio:</strong> Raúl Peche Robles</p>
         <p><strong>Dominio Oficial:</strong> https://calculadorarentabilidad.com</p>
-        <p><strong>Correo Electrónico de Contacto:</strong> <a href="mailto:raulpeche21@gmail.com" class="text-emerald-700 font-semibold hover:underline">raulpeche21@gmail.com</a></p>
+        <p><strong>Correo Electrónico de Contacto:</strong> <a href="mailto:calculadorarentabilidad@gmail.com" class="text-emerald-700 font-semibold hover:underline">calculadorarentabilidad@gmail.com</a></p>
         <p><strong>Ubicación:</strong> Granada, Andalucía, España</p>
       </div>
     </section>
@@ -97,7 +98,7 @@
     <section class="space-y-3">
       <h2 class="text-xl font-bold text-slate-900">4. Datos recopilados a través de canales de contacto</h2>
       <p class="text-sm text-slate-700 leading-relaxed">
-        Si el usuario decide ponerse en contacto con el titular mediante el correo electrónico habilitado o el formulario de la sección <a href="/contacto.html" class="text-emerald-700 font-bold hover:underline">Contacto</a>, únicamente se tratarán los datos facilitados (nombre, e-mail y mensaje) con la finalidad exclusiva de resolver la consulta formulada. La base legal para este tratamiento es el consentimiento implícito del usuario al remitir la comunicación. Los datos no se cederán a terceros salvo obligación legal.
+        Si el usuario decide ponerse en contacto con el titular mediante el correo electrónico habilitado (el formulario solo abre tu aplicación de correo) de la sección <a href="/contacto.html" class="text-emerald-700 font-bold hover:underline">Contacto</a>, únicamente se tratarán los datos facilitados (nombre, e-mail y mensaje) con la finalidad exclusiva de resolver la consulta formulada. La base legal para este tratamiento es el consentimiento implícito del usuario al remitir la comunicación. Los datos no se cederán a terceros salvo obligación legal.
       </p>
     </section>
 
@@ -105,7 +106,7 @@
     <section class="space-y-3">
       <h2 class="text-xl font-bold text-slate-900">5. Ejercicio de Derechos (ARCO/POL)</h2>
       <p class="text-sm text-slate-700 leading-relaxed">
-        Conforme a la normativa europea de protección de datos, el usuario tiene derecho a ejercitar sus derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad u oposición dirigiéndose por escrito al correo electrónico <a href="mailto:raulpeche21@gmail.com" class="text-emerald-700 font-semibold hover:underline">raulpeche21@gmail.com</a> con el asunto "Protección de Datos".
+        Conforme a la normativa europea de protección de datos, el usuario tiene derecho a ejercitar sus derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad u oposición dirigiéndose por escrito al correo electrónico <a href="mailto:calculadorarentabilidad@gmail.com" class="text-emerald-700 font-semibold hover:underline">calculadorarentabilidad@gmail.com</a> con el asunto "Protección de Datos".
       </p>
       <p class="text-sm text-slate-700 leading-relaxed">
         Si considera que sus derechos no han sido adecuadamente atendidos, tiene derecho a presentar una reclamación ante la autoridad de control competente, la <strong>Agencia Española de Protección de Datos (AEPD)</strong> en <a href="https://www.aepd.es" target="_blank" rel="noopener" class="text-emerald-700 font-bold hover:underline">www.aepd.es</a>.
@@ -119,13 +120,18 @@
   <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-3 justify-between">
     <p>© CalculadoraRentabilidad.com — Compromiso con la Privacidad del Usuario.</p>
     <nav class="flex flex-wrap gap-4">
-      <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
-      <a class="underline" href="/cookies.html">Cookies</a>
+      <a class="underline" href="/guias.html">Guías</a>
+      <a class="underline" href="/como-calculamos.html">Cómo calculamos</a>
+      <a class="underline" href="/sobre-nosotros.html">Sobre el proyecto</a>
       <a class="underline" href="/contacto.html">Contacto</a>
-      <a class="underline" href="/sobre-nosotros.html">Sobre Nosotros</a>
+      <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
+      <a class="underline" href="/privacidad.html">Privacidad</a>
+      <a class="underline" href="/cookies.html">Cookies</a>
+      <button class="underline" onclick="resetCookies()">Configurar cookies</button>
     </nav>
   </div>
 </footer>
 
+<script src="/consent.js"></script>
 </body>
 </html>

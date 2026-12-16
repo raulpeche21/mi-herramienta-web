@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2762238393110593" crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,7 +41,7 @@
       <img src="/logo-perfil.png?v=3" alt="Logo" class="w-8 h-8 rounded-lg object-contain">
       <span>Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span>
     </a>
-    <a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a>
+    <span class="flex gap-4"><a href="/guias.html" class="text-xs font-semibold text-slate-500 underline underline-offset-4">Guías</a><a href="/" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Volver al Inicio</a></span>
   </div>
 </header>
 
@@ -85,20 +86,11 @@
     <div class="md:col-span-3 panel p-6 bg-white">
       <h2 class="text-lg font-bold text-slate-900 mb-4 border-b pb-2">Enviar un mensaje</h2>
       
-      <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
-        <!-- Reemplaza ACCESS_KEY por tu clave gratuita de web3forms.com si deseas recibir notificaciones automáticas al email -->
-        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-        <input type="hidden" name="subject" value="Nuevo mensaje desde CalculadoraRentabilidad.com">
-        <input type="hidden" name="redirect" value="https://calculadorarentabilidad.com/contacto.html?enviado=true">
+      <form id="f" class="space-y-4">
 
         <div>
           <label for="nombre" class="block text-sm font-semibold text-slate-700 mb-1">Nombre completo</label>
           <input type="text" id="nombre" name="name" required placeholder="Ej. Carlos Mendoza" class="w-full border rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-        </div>
-
-        <div>
-          <label for="email" class="block text-sm font-semibold text-slate-700 mb-1">Correo electrónico de respuesta</label>
-          <input type="email" id="email" name="email" required placeholder="tu@email.com" class="w-full border rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
         </div>
 
         <div>
@@ -117,9 +109,10 @@
         </div>
 
         <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl shadow-sm transition text-sm cursor-pointer">
-          Enviar Consulta
+          Abrir en mi correo
         </button>
       </form>
+      <p class="text-xs text-slate-500 mt-3">Se abrirá tu aplicación de correo con el mensaje preparado. Si no se abre, escribe a calculadorarentabilidad@gmail.com.</p>
     </div>
   </div>
 </main>
@@ -128,13 +121,23 @@
   <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-3 justify-between">
     <p>© CalculadoraRentabilidad.com — Suite de cálculo financiero independiente.</p>
     <nav class="flex flex-wrap gap-4">
+      <a class="underline" href="/guias.html">Guías</a>
+      <a class="underline" href="/como-calculamos.html">Cómo calculamos</a>
+      <a class="underline" href="/sobre-nosotros.html">Sobre el proyecto</a>
+      <a class="underline" href="/contacto.html">Contacto</a>
       <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
       <a class="underline" href="/privacidad.html">Privacidad</a>
       <a class="underline" href="/cookies.html">Cookies</a>
-      <a class="underline font-bold" href="/sobre-nosotros.html">Sobre Nosotros</a>
+      <button class="underline" onclick="resetCookies()">Configurar cookies</button>
     </nav>
   </div>
 </footer>
 
+<script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const g=id=>document.getElementById(id);
+location.href='mailto:calculadorarentabilidad@gmail.com?subject='+encodeURIComponent('Web: '+g('asunto').selectedOptions[0].text)+'&body='+encodeURIComponent(g('mensaje').value+'\n\n'+g('nombre').value);});
+</script>
+<script src="/consent.js"></script>
 </body>
 </html>

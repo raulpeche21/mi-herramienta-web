@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2762238393110593" crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -69,7 +70,7 @@
             "name": "¿Por qué el alquiler tradicional tiene un trato fiscal preferencial frente al vacacional?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En España, los rendimientos netos del alquiler de vivienda habitual disfrutan de una reducción general en el IRPF del 50% (ampliable hasta el 90% en zonas de mercado residencial tensionado bajo determinados supuestos según la Ley por el Derecho a la Vivienda). El alquiler turístico o de corta estancia se considera arrendamiento de uso distinto a vivienda, por lo que tributa al 100% del rendimiento neto sin reducción estatal."
+              "text": "En España, el rendimiento neto del alquiler de vivienda habitual puede aplicar una reducción en el IRPF cuyo porcentaje depende de la fecha del contrato y de sus condiciones. El alquiler turístico o de corta estancia se considera arrendamiento de uso distinto a vivienda, por lo que tributa al 100% del rendimiento neto sin reducción estatal."
             }
           },
           {
@@ -104,6 +105,7 @@
       <img src="/logo-perfil.png?v=3" alt="Logo" class="w-8 h-8 rounded-lg object-contain">
       <span>Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span>
     </a>
+    <a href="/guias.html" class="ml-auto mr-4 text-xs font-semibold text-slate-500 underline underline-offset-4">Guías</a>
     <button id="shareBtn" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline underline-offset-4">Compartir</button>
   </div>
 </header>
@@ -135,10 +137,21 @@
     <!-- INPUTS -->
     <section class="lg:col-span-2 panel p-5" aria-label="Datos de tu vivienda">
       <div id="form"></div>
-      <label class="flex items-start gap-2 text-sm mt-4 p-3 bg-slate-50 border rounded-lg">
-        <input type="checkbox" id="red" checked class="mt-1">
-        <span>Aplicar la reducción del 50% en el alquiler tradicional (vivienda habitual del inquilino). Desmárcala si no cumples los requisitos.</span>
-      </label>
+      <div class="text-sm mt-4 p-3 bg-slate-50 border rounded-lg">
+        <label for="red" class="font-semibold block mb-1">Reducción en IRPF del alquiler tradicional</label>
+        <select id="red" class="w-full border rounded px-2 py-2 bg-white">
+          <option value="0">0 % (no es la vivienda habitual del inquilino)</option>
+          <option value="40">40 %</option>
+          <option value="50" selected>50 %</option>
+          <option value="60">60 %</option>
+          <option value="70">70 %</option>
+          <option value="85">85 %</option>
+          <option value="90">90 %</option>
+          <option value="95">95 %</option>
+          <option value="100">100 %</option>
+        </select>
+        <p class="text-xs text-slate-500 mt-1">Depende de la fecha del contrato y de sus condiciones. <a class="underline" href="/reduccion-irpf-alquiler.html">Comprueba cuál te toca</a>.</p>
+      </div>
     </section>
 
     <!-- RESULTADOS -->
@@ -211,7 +224,7 @@
           <li><strong>Ingresos estables:</strong> Flujo de caja constante y predecible durante contratos de 5 a 7 años.</li>
           <li><strong>Costes operativos reducidos:</strong> El inquilino asume los suministros (luz, agua, gas, internet).</li>
           <li><strong>Mantenimiento bajo:</strong> Menor desgaste estructural y rotación de inquilinos.</li>
-          <li><strong>Ventaja fiscal clave:</strong> Reducción en el IRPF del 50% sobre el rendimiento neto (ampliable en zonas tensionadas).</li>
+          <li><strong>Ventaja fiscal clave:</strong> Reducción en el IRPF sobre el rendimiento neto (el porcentaje depende del contrato).</li>
         </ul>
       </div>
 
@@ -224,7 +237,7 @@
         </p>
         <ul class="text-sm space-y-2 list-disc list-inside text-slate-700 pt-2">
           <li><strong>Facturación bruta elevada:</strong> Tarifas por noche muy superiores al prorrateo diario del alquiler mensual.</li>
-          <li><strong>Riesgo de impago cero:</strong> Cobro garantizado por plataformas antes de la entrada del cliente.</li>
+          <li><strong>Menor riesgo de impago:</strong> Las grandes plataformas cobran al huésped antes de la estancia.</li>
           <li><strong>Mayor flexibilidad:</strong> Posibilidad de ajustar precios por temporada y utilizar la vivienda.</li>
           <li><strong>Alta carga operativa:</strong> Limpiezas frecuentes, lavandería, rotación, suministros a cargo de la propiedad y comisiones del 15%-20%.</li>
         </ul>
@@ -240,7 +253,7 @@
       <div class="panel p-6 bg-slate-50 border-l-4 border-emerald-600 space-y-3">
         <h4 class="font-bold text-slate-900">Rendimiento Neto en Alquiler Tradicional</h4>
         <p class="text-sm text-slate-700">
-          Se deducen de los ingresos brutos todos los gastos necesarios para la obtención de los ingresos (IBI, comunidad, tasa de basuras, seguros, intereses de hipoteca, reparaciones y la amortización del 3% de la construcción). Sobre esa diferencia positiva, el propietario aplica una <strong>reducción estatal del 50%</strong>. Es decir, solo la mitad del beneficio neto tributa al tipo marginal de su IRPF (entre el 19% y el 47%).
+          Se deducen de los ingresos brutos todos los gastos necesarios para la obtención de los ingresos (IBI, comunidad, tasa de basuras, seguros, intereses de hipoteca, reparaciones y la amortización del 3% de la construcción). Sobre esa diferencia positiva, el propietario puede aplicar una <strong>reducción</strong>. Para contratos firmados entre el 26 de mayo de 2023 y el 30 de noviembre de 2026 la general es del 50%; para los firmados desde el 1 de diciembre de 2026 <a class="underline" href="/reduccion-irpf-alquiler.html">cambian los porcentajes</a>.
         </p>
       </div>
 
@@ -276,26 +289,26 @@
           <tbody class="divide-y divide-slate-200 text-slate-700">
             <tr>
               <td class="p-3 font-semibold">IBI, Basuras y Comunidad</td>
-              <td class="p-3 text-center text-emerald-700 font-bold">100% Deducible</td>
-              <td class="p-3 text-center text-emerald-700 font-bold">100% Deducible</td>
+              <td class="p-3 text-center text-emerald-700 font-bold">Deducible</td>
+              <td class="p-3 text-center text-emerald-700 font-bold">Deducible por los días alquilados</td>
             </tr>
             <tr>
               <td class="p-3 font-semibold">Suministros (Luz, Agua, Gas)</td>
               <td class="p-3 text-center text-slate-400">No aplica (Inquilino)</td>
-              <td class="p-3 text-center text-emerald-700 font-bold">100% Deducible</td>
+              <td class="p-3 text-center text-emerald-700 font-bold">Deducible</td>
             </tr>
             <tr>
               <td class="p-3 font-semibold">Comisión de Gestión / Plataformas</td>
               <td class="p-3 text-center text-emerald-700 font-bold">Deducible (si hay agencia)</td>
-              <td class="p-3 text-center text-emerald-700 font-bold">100% Deducible</td>
+              <td class="p-3 text-center text-emerald-700 font-bold">Deducible</td>
             </tr>
             <tr>
               <td class="p-3 font-semibold">Limpieza y Lavandería</td>
               <td class="p-3 text-center text-slate-400">No aplica</td>
-              <td class="p-3 text-center text-emerald-700 font-bold">100% Deducible</td>
+              <td class="p-3 text-center text-emerald-700 font-bold">Deducible</td>
             </tr>
             <tr>
-              <td class="p-3 font-semibold">Reducción del 50% en IRPF</td>
+              <td class="p-3 font-semibold">Reducción por vivienda en IRPF</td>
               <td class="p-3 text-center text-emerald-700 font-bold">SÍ (Vivienda Habitual)</td>
               <td class="p-3 text-center text-red-600 font-bold">NO</td>
             </tr>
@@ -313,7 +326,7 @@
       <details class="panel p-4"><summary class="font-semibold cursor-pointer">¿Cómo calcula la calculadora el beneficio neto del Airbnb?</summary>
         <p class="mt-2 text-slate-700">Ingresos = noches ocupadas × precio por noche. Se restan la comisión de la plataforma, la limpieza por cada estancia, los suministros, la gestión, el IBI, la comunidad y el seguro. Sobre el beneficio resultante se aplica el tipo marginal de IRPF que indiques.</p></details>
       <details class="panel p-4"><summary class="font-semibold cursor-pointer">¿Por qué el alquiler tradicional tributa menos?</summary>
-        <p class="mt-2 text-slate-700">En España, el arrendamiento de vivienda habitual puede aplicar una reducción del 50% (o mayor en zonas tensionadas) sobre el rendimiento neto. El alquiler turístico no suele tener esa reducción, por lo que el Airbnb necesita más ocupación para compensarlo.</p></details>
+        <p class="mt-2 text-slate-700">En España, el arrendamiento de vivienda habitual puede aplicar una reducción sobre el rendimiento neto. El porcentaje <a class="underline" href="/reduccion-irpf-alquiler.html">depende de la fecha y las condiciones del contrato</a>. El alquiler turístico no tiene esa reducción, por lo que el Airbnb necesita más ocupación para compensarlo.</p></details>
       <details class="panel p-4"><summary class="font-semibold cursor-pointer">¿Qué es la ocupación de equilibrio?</summary>
         <p class="mt-2 text-slate-700">Es el porcentaje de ocupación a partir del cual el alquiler turístico iguala el neto anual del tradicional. Si tu ocupación realista está por debajo, el alquiler tradicional es la opción más rentable y con menos trabajo.</p></details>
       <details class="panel p-4"><summary class="font-semibold cursor-pointer">¿Cómo afecta la amortización del inmueble en la declaración del IRPF?</summary>
@@ -322,30 +335,25 @@
         <p class="mt-2 text-slate-700">No incluye IVA, amortización exacta del inmueble, licencias autonómicas o municipales, tasas turísticas locales, costes de financiación hipotecaria ni la valoración económicamente computable de tu tiempo personal de gestión. Los resultados son orientativos: consulta a un asesor fiscal antes de tomar decisiones de inversión.</p></details>
     </div>
   </section>
+<section class="mt-12"><h2 class="text-2xl font-extrabold">Guías relacionadas</h2><ul class="list-disc pl-5 mt-3 space-y-1"><li><a class="underline text-emerald-700" href="/tributar-airbnb-irpf.html">Cómo tributa un Airbnb en el IRPF: ingresos, gastos y días sin alquilar</a></li><li><a class="underline text-emerald-700" href="/reduccion-irpf-alquiler.html">Reducción del IRPF por alquilar una vivienda: qué porcentaje te toca en 2026</a></li><li><a class="underline text-emerald-700" href="/requisitos-alquiler-turistico.html">Requisitos para poner un piso turístico en 2026: registro, comunidad y ayuntamiento</a></li><li><a class="underline text-emerald-700" href="/ejemplo-airbnb-vs-alquiler.html">Airbnb o alquiler tradicional: ejemplo completo con un piso de 200.000 €</a></li><li><a class="underline text-emerald-700" href="/ocupacion-de-equilibrio.html">Ocupación de equilibrio: cuántas noches necesitas para que compense el turístico</a></li></ul></section>
 </main>
 
 <div class="max-w-6xl mx-auto px-4 mb-6 hidden" id="adBottomWrap">
   <div class="slot h-[90px]" id="adBottom"></div>
 </div>
 
-<div id="ck" class="hidden fixed bottom-0 inset-x-0 z-50 p-4" role="dialog" aria-label="Aviso de cookies">
-  <div class="max-w-3xl mx-auto bg-white border rounded-lg shadow-lg p-4 flex flex-col sm:flex-row gap-3 sm:items-center" style="border-color:var(--ink)">
-    <p class="text-sm flex-1">Usamos cookies propias (técnicas) y, solo si las aceptas, de terceros (Google AdSense) para mostrar anuncios y analizar el uso. Puedes aceptarlas o rechazarlas con el mismo nivel de visibilidad. <a class="underline" href="/cookies.html">Más información</a></p>
-    <div class="flex gap-2">
-      <button id="ckNo" class="px-4 py-2 border rounded text-sm font-semibold tap-target">Rechazar</button>
-      <button id="ckYes" class="px-4 py-2 rounded text-sm font-semibold text-white tap-target" style="background:var(--ink)">Aceptar</button>
-    </div>
-  </div>
-</div>
-
 <footer class="border-t py-8 mt-4 text-sm text-slate-600" style="border-color:var(--line)">
   <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-3 justify-between">
     <p>© <span id="yr"></span> CalculadoraRentabilidad.com — Herramienta orientativa; no constituye asesoramiento fiscal, financiero ni jurídico.</p>
     <nav class="flex flex-wrap gap-4">
-      <a class="underline tap-target" href="/aviso-legal.html">Aviso Legal</a>
-      <a class="underline tap-target" href="/privacidad.html">Privacidad</a>
-      <a class="underline tap-target" href="/cookies.html">Cookies</a>
-      <button class="underline tap-target" onclick="resetCookies()">Configurar cookies</button>
+      <a class="underline" href="/guias.html">Guías</a>
+      <a class="underline" href="/como-calculamos.html">Cómo calculamos</a>
+      <a class="underline" href="/sobre-nosotros.html">Sobre el proyecto</a>
+      <a class="underline" href="/contacto.html">Contacto</a>
+      <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
+      <a class="underline" href="/privacidad.html">Privacidad</a>
+      <a class="underline" href="/cookies.html">Cookies</a>
+      <button class="underline" onclick="resetCookies()">Configurar cookies</button>
     </nav>
   </div>
 </footer>
@@ -392,7 +400,7 @@ $('red').addEventListener('change',update);
 function read(){
   const v={};
   IDS.forEach(id=>v[id]=parseFloat($(id+'_n').value)||0);
-  v.red=$('red').checked;
+  v.red=(parseFloat($('red').value)||0)/100;
   return v;
 }
 
@@ -407,7 +415,7 @@ function airbnb(v,occ){
 
 function trad(v){
   const ing=v.alquiler*Math.max(0,12-v.vacio), fijos=v.ibi+v.comunidad+v.seguro, bruto=ing-fijos;
-  const base=Math.max(0,bruto)*(v.red?0.5:1), imp=base*v.irpf/100;
+  const base=Math.max(0,bruto)*(1-v.red), imp=base*v.irpf/100;
   return {ing,fijos,bruto,imp,neto:bruto-imp};
 }
 
@@ -495,20 +503,8 @@ $('shareBtn').addEventListener('click',async()=>{
   }catch(e){}
 });
 
-const ADS_CLIENT='ca-pub-2762238393110593';
-function loadAds(){
-  if(ADS_CLIENT.includes('XXXX')||document.getElementById('adsScript'))return;
-  const s=document.createElement('script');s.id='adsScript';s.async=true;s.crossOrigin='anonymous';
-  s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADS_CLIENT;document.head.appendChild(s);
-}
-function getCk(){try{return localStorage.getItem('ck')}catch(e){return null}}
-function syncCkPad(){document.body.style.paddingBottom=$('ck').classList.contains('hidden')?'':$('ck').offsetHeight+'px'}
-function setCk(x){try{localStorage.setItem('ck',x)}catch(e){}$('ck').classList.add('hidden');syncCkPad();if(x==='yes')loadAds()}
-function resetCookies(){try{localStorage.removeItem('ck')}catch(e){}$('ck').classList.remove('hidden');syncCkPad()}
-$('ckYes').onclick=()=>setCk('yes');$('ckNo').onclick=()=>setCk('no');
-window.addEventListener('resize',syncCkPad);
-const c=getCk(); if(!c)$('ck').classList.remove('hidden'); else if(c==='yes')loadAds();
-syncCkPad();
+
+
 
 $('yr').textContent=new Date().getFullYear();
 update();
@@ -558,5 +554,6 @@ document.getElementById('downloadPdfBtn')?.addEventListener('click', function ()
   window.print();
 });
 </script>
+<script src="/consent.js"></script>
 </body>
 </html>
