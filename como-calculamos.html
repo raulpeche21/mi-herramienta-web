@@ -21,22 +21,22 @@
 <body>
 <header class="border-b bg-white sticky top-0 z-30 shadow-sm">
   <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
-    <a href="/" class="font-extrabold text-lg flex items-center gap-2.5"><img src="/logo-perfil.png?v=3" alt="Logo" class="w-8 h-8 rounded-lg object-contain"><span class="hidden sm:inline">Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span></a>
-    <nav class="flex gap-4 text-sm font-semibold"><a href="/">Calculadoras</a><a href="/guias.html">Guías</a></nav>
+    <a href="/" class="font-extrabold text-lg flex items-center gap-2.5"><img src="/logo-perfil.png?v=3" alt="Logo de CalculadoraRentabilidad.com" class="w-8 h-8 rounded-lg object-contain"><span class="hidden sm:inline">Calculadora<span class="text-emerald-600">Rentabilidad</span>.com</span></a>
+    <nav class="flex gap-4 text-sm font-semibold" aria-label="Principal"><a href="/">Calculadoras</a><a href="/calculadora-itp.html">ITP</a><a href="/guias.html">Guías</a><a href="/glosario-financiero-inmobiliario.html" class="hidden sm:inline">Glosario</a></nav>
   </div>
 </header>
 <main class="max-w-3xl mx-auto px-4 py-10"><div class="bg-white border rounded-xl p-6 md:p-10 prose">
 <h1 class="text-3xl font-extrabold">Cómo calculamos</h1><p>Estas son las fórmulas que ejecutan las calculadoras, para que puedas comprobarlas.</p>
 <h2>Airbnb frente a alquiler tradicional</h2><ul><li>Noches = 365 × ocupación.</li><li>Ingresos turísticos = noches × precio.</li><li>Limpieza = (noches / estancia media) × coste por limpieza.</li><li>Neto turístico = ingresos − comisión − limpieza − suministros − gestión − gastos fijos − IRPF.</li><li>Neto tradicional = alquiler × meses ocupados − gastos fijos − IRPF sobre la parte no reducida.</li><li>Equilibrio: primera ocupación, en pasos de 0,5 puntos, en la que el neto turístico iguala al tradicional.</li></ul>
 <p><strong>Simplificaciones:</strong> se aplica un único tipo marginal; no se incluyen amortización, intereses de hipoteca, reparaciones, imputación de rentas por días vacíos ni reparto de gastos fijos por días.</p>
-<h2>Hipoteca</h2><ul><li>Cuota por el sistema francés: C = P × i / (1 − (1 + i)<sup>−n</sup>), con i mensual y n en meses.</li><li>Gastos de compra estimados en el 10 % del precio; el real depende de tu comunidad.</li><li>Endeudamiento = cuota / ingresos netos. No suma otras deudas.</li></ul>
+<h2>Hipoteca</h2><ul><li>Cuota por el sistema francés: C = P × i / (1 − (1 + i)<sup>−n</sup>), con i mensual y n en meses.</li><li>Gastos de compra: ITP según la comunidad autónoma (tipos generales de 2026, con tramos aplicados solo a la parte del precio que entra en cada tramo) o, en obra nueva, IVA del 10 % más un AJD estimado del 1 %; más una estimación de notaría, registro y gestoría de 1.500 € más el 0,4 % del precio. Los tipos reducidos (jóvenes, familia numerosa) no se aplican.</li><li>Endeudamiento = cuota / ingresos netos. No suma otras deudas.</li></ul>
 <h2>Ahorro e interés compuesto</h2><ul><li>Tipo mensual equivalente = (1 + rentabilidad anual)<sup>1/12</sup> − 1.</li><li>Capital final = inicial capitalizado + valor futuro de las aportaciones.</li><li>La cifra del 4 % es una referencia orientativa de retirada, no una renta garantizada.</li></ul>
 <p><strong>No se descuentan</strong> inflación, comisiones ni impuestos.</p>
-</div></main>
+<p class="byline"><span>Última revisión: 18 de diciembre de 2026 · Editor: <a href="/sobre-nosotros.html#autor">Raúl Peche</a></span></p></div></main>
 <footer class="border-t py-8 mt-8 text-sm text-slate-600">
   <div class="max-w-3xl mx-auto px-4">
-    <p class="mb-3">© CalculadoraRentabilidad.com — Información orientativa; no es asesoramiento fiscal, financiero ni jurídico.</p>
-    <nav class="flex flex-wrap gap-4 underline"><a href="/guias.html">Guías</a><a href="/como-calculamos.html">Cómo calculamos</a><a href="/sobre-nosotros.html">Sobre el proyecto</a><a href="/contacto.html">Contacto</a><a href="/aviso-legal.html">Aviso Legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a><button class="underline" onclick="resetCookies()">Configurar cookies</button></nav>
+    <p class="mb-3">© CalculadoraRentabilidad.com — Información orientativa; no es asesoramiento fiscal, financiero ni jurídico. Datos revisados el 18 de diciembre de 2026.</p>
+    <nav class="flex flex-wrap gap-4 underline" aria-label="Pie de página"><a href="/guias.html">Guías</a><a href="/calculadora-itp.html">Calculadora ITP</a><a href="/glosario-financiero-inmobiliario.html">Glosario</a><a href="/como-calculamos.html">Cómo calculamos</a><a href="/politica-editorial.html">Política editorial</a><a href="/sobre-nosotros.html">Sobre el proyecto</a><a href="/contacto.html">Contacto</a><a href="/aviso-legal.html">Aviso Legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a><button class="underline" onclick="resetCookies()">Configurar cookies</button></nav>
   </div>
 </footer>
 <script src="/consent.js"></script>

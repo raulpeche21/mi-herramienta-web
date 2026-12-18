@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calculadora de Hipoteca y Viabilidad Bancaria | CalculadoraRentabilidad.com</title>
-  <meta name="description" content="Calcula tu cuota mensual de hipoteca con sistema francés, intereses totales, gastos ocultos de compraventa (10% ITP/Notaría) y scoring de endeudamiento del Banco de España.">
+  <meta name="description" content="Calcula tu cuota mensual de hipoteca con sistema francés, intereses totales, gastos de compraventa según tu comunidad (ITP o IVA/AJD, notaría y registro) y scoring de endeudamiento del Banco de España.">
   <link rel="canonical" href="https://calculadorarentabilidad.com/calculadora-hipoteca.html">
   
   <!-- FAVICON OFICIAL -->
@@ -161,6 +161,13 @@
         <input type="range" id="ingresos" min="1000" max="8000" step="50" value="2400" class="w-full">
         <p class="text-xs text-slate-500 mt-1">Suma de ingresos de los titulares.</p>
       </div>
+      <div class="mb-2 pt-2 border-t">
+        <label for="ccaa" class="block text-sm font-semibold mb-1">Comunidad autónoma de la vivienda</label>
+        <select id="ccaa" class="w-full border rounded-lg p-2 text-sm"><option>Andalucía</option><option>Aragón</option><option>Asturias</option><option>Baleares</option><option>Canarias</option><option>Cantabria</option><option>Castilla y León</option><option>Castilla-La Mancha</option><option>Cataluña</option><option>Comunidad Valenciana</option><option>Extremadura</option><option>Galicia</option><option>La Rioja</option><option>Madrid</option><option>Murcia</option><option>Navarra</option><option>País Vasco</option></select>
+        <label for="tipoviv" class="block text-sm font-semibold mb-1 mt-3">Tipo de vivienda</label>
+        <select id="tipoviv" class="w-full border rounded-lg p-2 text-sm"><option value="usada">Segunda mano (ITP)</option><option value="nueva">Obra nueva (IVA 10 % + AJD)</option></select>
+        <p class="text-xs text-slate-500 mt-1">Usa los tipos generales de 2026. Consulta la <a class="underline" href="/calculadora-itp.html">calculadora de ITP</a> para el detalle.</p>
+      </div>
     </section>
 
     <!-- RESULTADOS -->
@@ -188,7 +195,7 @@
         <h3 class="font-extrabold text-sm uppercase tracking-wider text-slate-500 mb-3">Costes totales de la operación</h3>
         <table class="w-full text-sm">
           <tbody>
-            <tr class="border-b"><td class="py-2 text-slate-600">Gastos e impuestos de compra (~10% ITP/Notaría)</td><td id="gastos_compra_res" class="py-2 text-right font-semibold">-- €</td></tr>
+            <tr class="border-b"><td class="py-2 text-slate-600">Gastos e impuestos de compra (<span id="gastos_pct">ITP, notaría y registro</span>)</td><td id="gastos_compra_res" class="py-2 text-right font-semibold">-- €</td></tr>
             <tr class="border-b"><td class="py-2 text-slate-600">Ahorro total necesario (Entrada + Gastos)</td><td id="ahorro_total_necesario" class="py-2 text-right font-extrabold text-slate-900">-- €</td></tr>
             <tr class="border-b"><td class="py-2 text-slate-600">Total intereses pagados al banco</td><td id="intereses_totales_res" class="py-2 text-right font-semibold text-amber-700">-- €</td></tr>
             <tr><td class="py-2 text-slate-900 font-bold">Coste total del inmueble (Precio + Intereses)</td><td id="coste_total_inmueble" class="py-2 text-right font-extrabold text-slate-900">-- €</td></tr>
@@ -330,22 +337,13 @@
         <p class="mt-2 text-slate-700 text-sm">Al realizar amortizaciones parciales puedes elegir entre reducir la cuota mensual (manteniendo el plazo restante) o reducir el plazo de la hipoteca (manteniendo la cuota). Financieramente, reducir plazo ahorra mayor cantidad total de intereses a largo plazo.</p></details>
     </div>
   </section>
-<section class="mt-12"><h2 class="text-2xl font-extrabold">Guías relacionadas</h2><ul class="list-disc pl-5 mt-3 space-y-1"><li><a class="underline text-emerald-700" href="/gastos-comprar-vivienda.html">Gastos de comprar una vivienda: cuánto ahorro necesitas además de la entrada</a></li><li><a class="underline text-emerald-700" href="/cuanta-hipoteca-puedo-pedir.html">Cuánta hipoteca puedo pedir según mi sueldo</a></li><li><a class="underline text-emerald-700" href="/hipoteca-fija-variable-mixta.html">Hipoteca fija, variable o mixta: cuánto cambia la cuota</a></li></ul></section>
+<section class="mt-12"><h2 class="text-2xl font-extrabold">Guías relacionadas</h2><ul class="list-disc pl-5 mt-3 space-y-1"><li><a class="underline text-emerald-700" href="/gastos-comprar-vivienda.html">Gastos de comprar una vivienda: cuánto ahorro necesitas además de la entrada</a></li><li><a class="underline text-emerald-700" href="/cuanta-hipoteca-puedo-pedir.html">Cuánta hipoteca puedo pedir según mi sueldo</a></li><li><a class="underline text-emerald-700" href="/hipoteca-fija-variable-mixta.html">Hipoteca fija, variable o mixta: cuánto cambia la cuota</a></li><li><a class="underline text-emerald-700" href="/cuota-hipoteca-ejemplos.html">Cuota de una hipoteca: fórmula, ejemplo y tabla</a></li><li><a class="underline text-emerald-700" href="/calculadora-itp.html">Calculadora de ITP por comunidad autónoma</a></li><li><a class="underline text-emerald-700" href="/ahorrar-entrada-vivienda.html">Cuánto ahorro necesitas para comprar una vivienda</a></li><li><a class="underline text-emerald-700" href="/amortizar-hipoteca-o-invertir.html">¿Amortizar la hipoteca o invertir?</a></li></ul></section>
 </main>
 
-<footer class="border-t py-8 mt-12 text-sm text-slate-600" style="border-color:var(--line)">
-  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-3 justify-between">
-    <p>© CalculadoraRentabilidad.com — Simulación orientativa bajo sistema de amortización francés.</p>
-    <nav class="flex flex-wrap gap-4">
-      <a class="underline" href="/guias.html">Guías</a>
-      <a class="underline" href="/como-calculamos.html">Cómo calculamos</a>
-      <a class="underline" href="/sobre-nosotros.html">Sobre el proyecto</a>
-      <a class="underline" href="/contacto.html">Contacto</a>
-      <a class="underline" href="/aviso-legal.html">Aviso Legal</a>
-      <a class="underline" href="/privacidad.html">Privacidad</a>
-      <a class="underline" href="/cookies.html">Cookies</a>
-      <button class="underline" onclick="resetCookies()">Configurar cookies</button>
-    </nav>
+<footer class="border-t py-8 mt-8 text-sm text-slate-600">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="mb-3">© 2026 CalculadoraRentabilidad.com — Información orientativa; no es asesoramiento fiscal, financiero ni jurídico. Datos revisados por última vez el 18 de diciembre de 2026.</p>
+    <nav class="flex flex-wrap gap-4 underline" aria-label="Pie de página"><a href="/guias.html">Guías</a><a href="/calculadora-itp.html">Calculadora ITP</a><a href="/glosario-financiero-inmobiliario.html">Glosario</a><a href="/como-calculamos.html">Cómo calculamos</a><a href="/politica-editorial.html">Política editorial</a><a href="/sobre-nosotros.html">Sobre el proyecto</a><a href="/contacto.html">Contacto</a><a href="/aviso-legal.html">Aviso Legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a><button class="underline" onclick="resetCookies()">Configurar cookies</button></nav>
   </div>
 </footer>
 
@@ -380,7 +378,13 @@ function calcular(){
 
   const totalPagado = cuota * meses;
   const interesesTotales = Math.max(0, totalPagado - capital);
-  const gastosCompra = precio * 0.10;
+  const ITP_T={"Andalucía": [[0, 7]], "Aragón": [[0, 8], [400000, 8.5], [450000, 9], [500000, 9.5], [750000, 10]], "Asturias": [[0, 8], [300000, 9], [500000, 10]], "Baleares": [[0, 8], [400000, 9], [600000, 10], [1000000, 12], [2000000, 13]], "Canarias": [[0, 6.5]], "Cantabria": [[0, 9]], "Castilla y León": [[0, 8], [250000, 10]], "Castilla-La Mancha": [[0, 9]], "Cataluña": [[0, 10], [600000, 11], [900000, 12], [1500000, 13]], "Comunidad Valenciana": [[0, 9], [1000000, 11]], "Extremadura": [[0, 8], [360000, 10], [600000, 11]], "Galicia": [[0, 8]], "La Rioja": [[0, 7]], "Madrid": [[0, 6]], "Murcia": [[0, 8]], "Navarra": [[0, 6]], "País Vasco": [[0, 4]]};
+  function itpCalc(c,p){const t=ITP_T[c]||[[0,8]];let tot=0;for(let i=0;i<t.length;i++){const a=t[i][0],b=i+1<t.length?t[i+1][0]:Infinity;if(p>a)tot+=(Math.min(p,b)-a)*t[i][1]/100}return tot}
+  const ccaaSel=$('ccaa')?$('ccaa').value:'Madrid';const nueva=$('tipoviv')&&$('tipoviv').value==='nueva';
+  const otrosGastos=precio>0?1500+precio*0.004:0;
+  const impuestosCompra=nueva?precio*0.11:itpCalc(ccaaSel,precio);
+  const gastosCompra = impuestosCompra+otrosGastos;
+  if($('gastos_pct'))$('gastos_pct').textContent=(precio>0?(gastosCompra/precio*100).toFixed(1).replace('.',','):'0')+' % del precio';
   const colchonNecesario = ahorros + gastosCompra;
   const ratio = ingresos > 0 ? (cuota / ingresos) * 100 : 0;
 
@@ -454,6 +458,8 @@ document.getElementById('downloadCsvBtn')?.addEventListener('click', function ()
   document.body.removeChild(a);
 });
 </script>
-<script src="/consent.js"></script>
+<script src="/consent.js">
+['ccaa','tipoviv'].forEach(i=>{const e=document.getElementById(i);if(e)e.addEventListener('input',calcular)});
+</script>
 </body>
 </html>
